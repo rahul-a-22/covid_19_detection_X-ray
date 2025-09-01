@@ -20,5 +20,5 @@ venv/
 Thumbs.db
 
 # Specific to this project
-covid_detection_model.pth
+# covid_detection_model.pth
 COVID-19_Radiography_Dataset/
