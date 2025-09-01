@@ -1,0 +1,13 @@
+torch==2.8.0
+torchvision==0.23.0
+Pillow==9.4.0
+matplotlib==3.10.5
+# Use NumPy < 2.0 to satisfy Streamlit 1.32 and Matplotlib
+numpy==1.26.4
+streamlit==1.32.0
+flask==3.0.0
+flask-cors==4.0.0
+werkzeug==3.0.1
+requests==2.31.0
+plotly==5.18.0
+reportlab==4.0.7
