@@ -11,8 +11,8 @@ This project utilizes the **COVID-19 Radiography Database**. You can download th
 
 ```bash
 # 1. Clone and navigate to project
-git clone <repository-url>
-cd Mini_project
+git clone https://github.com/rahul-a-22/covid_19_detection_X-ray.git
+cd covid_19_detection_X-ray
 
 # 2. Create virtual environment
 python -m venv .venv
@@ -61,8 +61,8 @@ pip install -r requirements.txt
 
 1. **Clone or download the project files**
    ```bash
-   git clone <repository-url>
-   cd Mini_project
+   git clone https://github.com/rahul-a-22/covid_19_detection_X-ray.git
+   cd covid_19_detection_X-ray
    ```
 
 2. **Create and activate virtual environment (Recommended)**
